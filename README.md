@@ -1,5 +1,7 @@
 # GEOlocus Citation-Lift Study
 
+**Status, December 2026: this project is closed and no longer maintained. study.geolocus.ai now leads to answershare.com. The repository stays public as a record of the protocol.**
+
 This repository measures whether GEOlocus.ai translation-layer pages increase citation probability in live grounded AI search compared with matched control pages. The study logs crawler access, prompt responses, citations, source rank, answer absorption, and page-level GEO metrics across ChatGPT Search, Perplexity, Google AI Mode, Gemini, Claude, and Grok.
 
 The primary outcome is citation rate. Secondary outcomes include position-adjusted word count, source grounding ratio, crawl-to-citation lag, citation support accuracy, and answer absorption.
@@ -8,7 +10,7 @@ The protocol is pre-registered in `docs/protocol.md`. Do not change hypotheses, 
 
 ## Phasing
 
-**v0.1 (current) — pipeline sanity-check.** 20 page pairs in the GEO-methodology cluster, single-prompt-type, Perplexity API only, 160 observations. Validates that pages are crawlable, bots actually retrieve treatment URLs, citation parsing is accurate, and the pipeline writes clean observations to the database. Not powered for inference.
+**v0.1 — pipeline sanity-check.** 20 page pairs in the GEO-methodology cluster, single-prompt-type, Perplexity API only, 160 observations. Validates that pages are crawlable, bots actually retrieve treatment URLs, citation parsing is accurate, and the pipeline writes clean observations to the database. Not powered for inference.
 
 **v1 — full study.** 60 page pairs across 4 topic clusters, 6 prompt types, 6 platforms, 3 repeated runs = 6,480 observations. Powered to detect a 5-10 percentage-point lift at 5% baseline citation rate.
 
@@ -33,4 +35,4 @@ docs/           protocol, data dictionary, adjudication guide, v0.1 plan
 
 ## Status
 
-Bootstrapped 2026-05-20. v0.1 epic + child issues filed in `.beads/`. Run `bd ready` for the current task list.
+Bootstrapped 2026-05-20. v0.1 epic + child issues filed in `.beads/`.
